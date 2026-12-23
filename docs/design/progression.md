@@ -11,7 +11,7 @@ Lastly, whilst not finalised, an Ender Dragon overhaul would be good as well.
 ## The Central Portal
 <figure markdown="span">
 
-![](/assets/images/end-portal-runes-concept.png)
+![](../assets/images/end-portal-runes-concept.png)
 
 <figcaption>Concept art for the Central Portal, with glowing runes.</figcaption>
 
